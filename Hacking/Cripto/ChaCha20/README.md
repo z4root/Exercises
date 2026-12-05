@@ -4,8 +4,6 @@ ChaCha20 was designed by renowned cryptographer Daniel J. Bernstein in 2008
 
 "Establish it as the industry standar for secure mobile and IoT comunication."
 
----
-
 #### **Quarter-round: Hear of ChaCha20**
 
 ![](https://i.sstatic.net/lHwDn.png)
